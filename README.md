@@ -1,4 +1,4 @@
-# DSD-8 | Time-aware and fault-recoverable microprocessor
+# 8-bit DSD-8 Processor with Integrated Programmable Timer and Watchdog Counter
 
 ## 1. Introduction
 
