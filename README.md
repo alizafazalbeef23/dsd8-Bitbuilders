@@ -10,7 +10,7 @@ The intended design combines a **16-bit programmable timer** with a **watchdog c
 | :---: | :---: | :---: | :---: |
 | **8 bits** | **16 bits** | **16 bits** | **240 / 240** |
 
-### Start here: what does the system actually do?
+### what does the system actually do?
 
 Imagine a small embedded controller that must calculate a result, wait for a defined interval and recover if its program stops making progress. The CPU performs the calculation. The timer acts like a stopwatch running alongside the CPU. The watchdog acts like a supervisor that expects periodic confirmation that the program is still making progress. These are three distinct jobs, carried out by hardware working together.
 
